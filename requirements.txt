@@ -1,0 +1,25 @@
+# Core AI Dependencies
+crewai[tools]>=0.186.1
+langchain>=0.2.16
+langchain-anthropic>=0.1.23
+anthropic>=0.34.2
+
+# Web Framework
+flask>=2.3.0
+flask-cors
+gunicorn>=23.0.0
+
+# Data Processing
+pandas>=2.3.2
+pydantic>=2.9.2
+python-dotenv>=1.1.1
+
+# Additional Dependencies
+requests>=2.32.3
+crewai-tools
+
+# For NANDA Adapter (if using MongoDB)
+pymongo
+
+# Note: Install NANDA adapter from source:
+# pip install -e ./nanda_fitness_deploy/adapter-main
